@@ -44,21 +44,21 @@ My bias is simple: start with the simplest system that can work, add agents only
 ### What I'm Up To?
 
 <p align="center">
-  <strong>Watch my most recent video:</strong> <a href="https://www.youtube.com/watch?v=WkZgIRTog1k">Agents forgetting things is usually a context problem.
+  <strong>Watch my most recent video:</strong> <a href="https://www.youtube.com/watch?v=TtBhFihZNYE">Fable 5.2 burns through tokens when it does all the work itself.
 
-When the model generates a response, it only</a>
+Use it as the manager. It plans th</a>
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=WkZgIRTog1k">
-    <img src="https://i.ytimg.com/vi/WkZgIRTog1k/maxresdefault.jpg" alt="Latest What&#x27;s AI video: Agents forgetting things is usually a context problem.
+  <a href="https://www.youtube.com/watch?v=TtBhFihZNYE">
+    <img src="https://i.ytimg.com/vi/TtBhFihZNYE/maxresdefault.jpg" alt="Latest What&#x27;s AI video: Fable 5.2 burns through tokens when it does all the work itself.
 
-When the model generates a response, it only" width="560">
+Use it as the manager. It plans th" width="560">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=WkZgIRTog1k"><strong>Watch on YouTube</strong></a>
+  <a href="https://www.youtube.com/watch?v=TtBhFihZNYE"><strong>Watch on YouTube</strong></a>
 </p>
 <!-- LATEST_YOUTUBE_VIDEO:END -->
 
