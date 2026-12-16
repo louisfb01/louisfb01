@@ -44,17 +44,17 @@ My bias is simple: start with the simplest system that can work, add agents only
 ### What I'm Up To?
 
 <p align="center">
-  <strong>Watch my most recent video:</strong> <a href="https://www.youtube.com/watch?v=rzo-p4E6dqo">How a Senior AI Engineer Uses Claude to Write Articles</a>
+  <strong>Watch my most recent video:</strong> <a href="https://www.youtube.com/watch?v=FYnFQJ0LgPQ">Scheduled Tasks: Don&#x27;t Start With Automations</a>
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=rzo-p4E6dqo">
-    <img src="https://i.ytimg.com/vi/rzo-p4E6dqo/maxresdefault.jpg" alt="Latest What&#x27;s AI video: How a Senior AI Engineer Uses Claude to Write Articles" width="560">
+  <a href="https://www.youtube.com/watch?v=FYnFQJ0LgPQ">
+    <img src="https://i.ytimg.com/vi/FYnFQJ0LgPQ/maxresdefault.jpg" alt="Latest What&#x27;s AI video: Scheduled Tasks: Don&#x27;t Start With Automations" width="560">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=rzo-p4E6dqo"><strong>Watch on YouTube</strong></a>
+  <a href="https://www.youtube.com/watch?v=FYnFQJ0LgPQ"><strong>Watch on YouTube</strong></a>
 </p>
 <!-- LATEST_YOUTUBE_VIDEO:END -->
 
