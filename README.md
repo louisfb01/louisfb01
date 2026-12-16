@@ -44,17 +44,17 @@ My bias is simple: start with the simplest system that can work, add agents only
 ### What I'm Up To?
 
 <p align="center">
-  <strong>Watch my most recent video:</strong> <a href="https://www.youtube.com/watch?v=YVpYLfuDjWg">The Skill and Second Brain Setup of a Senior AI Engineer (Paul Iusztin)</a>
+  <strong>Watch my most recent video:</strong> <a href="https://www.youtube.com/watch?v=rzo-p4E6dqo">How a Senior AI Engineer Uses Claude to Write Articles</a>
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=YVpYLfuDjWg">
-    <img src="https://i.ytimg.com/vi/YVpYLfuDjWg/maxresdefault.jpg" alt="Latest What&#x27;s AI video: The Skill and Second Brain Setup of a Senior AI Engineer (Paul Iusztin)" width="560">
+  <a href="https://www.youtube.com/watch?v=rzo-p4E6dqo">
+    <img src="https://i.ytimg.com/vi/rzo-p4E6dqo/maxresdefault.jpg" alt="Latest What&#x27;s AI video: How a Senior AI Engineer Uses Claude to Write Articles" width="560">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=YVpYLfuDjWg"><strong>Watch on YouTube</strong></a>
+  <a href="https://www.youtube.com/watch?v=rzo-p4E6dqo"><strong>Watch on YouTube</strong></a>
 </p>
 <!-- LATEST_YOUTUBE_VIDEO:END -->
 
