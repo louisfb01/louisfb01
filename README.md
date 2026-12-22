@@ -44,17 +44,17 @@ My bias is simple: start with the simplest system that can work, add agents only
 ### What I'm Up To?
 
 <p align="center">
-  <strong>Watch my most recent video:</strong> <a href="https://www.youtube.com/watch?v=1GXZ0wmYnXY">How a Zapier ML Engineer Uses Claude Code to Plan His Day | Miguel Otero Pedrido</a>
+  <strong>Watch my most recent video:</strong> <a href="https://www.youtube.com/watch?v=hCqvXM2IBGg">What Is a Software Factory? AI Coding Agents in Action</a>
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=1GXZ0wmYnXY">
-    <img src="https://i.ytimg.com/vi/1GXZ0wmYnXY/maxresdefault.jpg" alt="Latest What&#x27;s AI video: How a Zapier ML Engineer Uses Claude Code to Plan His Day | Miguel Otero Pedrido" width="560">
+  <a href="https://www.youtube.com/watch?v=hCqvXM2IBGg">
+    <img src="https://i.ytimg.com/vi/hCqvXM2IBGg/maxresdefault.jpg" alt="Latest What&#x27;s AI video: What Is a Software Factory? AI Coding Agents in Action" width="560">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=1GXZ0wmYnXY"><strong>Watch on YouTube</strong></a>
+  <a href="https://www.youtube.com/watch?v=hCqvXM2IBGg"><strong>Watch on YouTube</strong></a>
 </p>
 <!-- LATEST_YOUTUBE_VIDEO:END -->
 
