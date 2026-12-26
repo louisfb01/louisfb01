@@ -44,17 +44,17 @@ My bias is simple: start with the simplest system that can work, add agents only
 ### What I'm Up To?
 
 <p align="center">
-  <strong>Watch my most recent video:</strong> <a href="https://www.youtube.com/watch?v=DT2Ed5K7Gps">What do you need to run Claude Code from your phone?</a>
+  <strong>Watch my most recent video:</strong> <a href="https://www.youtube.com/watch?v=mDuEiFLHeAc">An agent found and cut this podcast clip</a>
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=DT2Ed5K7Gps">
-    <img src="https://i.ytimg.com/vi/DT2Ed5K7Gps/maxresdefault.jpg" alt="Latest What&#x27;s AI video: What do you need to run Claude Code from your phone?" width="560">
+  <a href="https://www.youtube.com/watch?v=mDuEiFLHeAc">
+    <img src="https://i.ytimg.com/vi/mDuEiFLHeAc/maxresdefault.jpg" alt="Latest What&#x27;s AI video: An agent found and cut this podcast clip" width="560">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=DT2Ed5K7Gps"><strong>Watch on YouTube</strong></a>
+  <a href="https://www.youtube.com/watch?v=mDuEiFLHeAc"><strong>Watch on YouTube</strong></a>
 </p>
 <!-- LATEST_YOUTUBE_VIDEO:END -->
 
